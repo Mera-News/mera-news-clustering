@@ -192,3 +192,5 @@ To contribute, see `CONTRIBUTING.md`.
 ## Contributing
 
 Issues and pull requests are welcome. See `CONTRIBUTING.md`.
+
+Follow Mera News on [LinkedIn](https://www.linkedin.com/company/mera-labs-b-v/), [Instagram](https://www.instagram.com/mera_news_nl), [X](https://x.com/meranewsnl), [YouTube](https://www.youtube.com/@MeraLabsBV) and [Reddit](https://www.reddit.com/r/MeraNews/). It is made by [Abhijeet Chakraborty](https://www.linkedin.com/in/abhijeet1403/) in Amsterdam.
